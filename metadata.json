@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Health",
+  "description": "Doctor appointment booking system with specialist directory, real-time slot scheduling, patient intake, and PostgreSQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
